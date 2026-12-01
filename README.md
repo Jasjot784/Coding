@@ -20,6 +20,8 @@
 
 ## LC3947: very similar to LC3946, see how the constraints has led us to go from DP to greedy, did you even thought of greedy while attempting 3946?
 
+## LC1201: Contains 2 very good concepts, how to calculate LCM of 3 numbers, and how do we get multiples in a certain range
+
 
 
 
