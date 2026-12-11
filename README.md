@@ -25,6 +25,8 @@
 
 ## CF2292E (Blush): Greedy simulation fails, binary search the number of rounds r (monotone). The statement gives the upper bound 30*(k+1). In ok(r): split r into m=min(k+1,r) segments of q or q+1 rounds (a compliment resets the opponent's speed, and doubling is exponential, so many short segments beat one long one). Why the cap 50: max position is about a+30*(k+1)*x = 3e13 < 2^45, so a segment of length >= 50 lets the opponent travel ~2^50 and always pass, hence infeasible; it also stops 1LL<<q overflowing. Only endpoint segments need checking because the gap is linear in the segment index. Answer = a + r*x
 
+## LC3983: Cannot have better way when dealing with subsequence problem. and/or dealing with atmost 1 problems
+
 
 
 
